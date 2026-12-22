@@ -1,7 +1,7 @@
 cask "rive-cli" do
-  version "1.15.0"
-  sha256 arm:          "bf9fe1bbdeac5b84853969a3cf5ffe7cff0e10d7fc97899c9cbe434b434db777",
-         x86_64_linux: "409377705d3b17bb9f4436c4c46a12894453040e2fd0d3befa71f44c0d73e3fc"
+  version "1.16.0"
+  sha256 arm:          "f2d46d5373b920ebecf147723a95692e99110cb0b1e6cafcde4d0d80a4dd2812",
+         x86_64_linux: "5a8746d5aadbeebfca98d5bf78bd49e4ebfce8aea5b766171af5e2c9c33f5169"
 
   on_macos do
     url "https://releases.rive.app/cli/v#{version}/rive-macos-arm64.tar.gz"
