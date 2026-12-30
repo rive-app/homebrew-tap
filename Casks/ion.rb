@@ -1,6 +1,6 @@
 cask "ion" do
-  version "0.1.343"
-  sha256 "0e5b171aaf2daf82b83c87ddad3bbf758f0795192c659a73858204616964eb63"
+  version "0.1.346"
+  sha256 "b1e4acbe87f86286956cd138726414538d99bad2f5759cab6b83998002df0ab2"
 
   url "https://releases.rive.app/ion/v#{version}/Ion-macos-arm64.zip"
   name "Ion"
